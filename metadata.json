@@ -1,0 +1,6 @@
+{
+  "name": "AI 跨界音樂元素工作站 v33",
+  "description": "Joan Miró 網路安全色護眼版跨界音樂元素工作站，整合四大曲風資料庫、Gemini 深度解析與 Lyria 3.5 AI 作曲工作室。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
